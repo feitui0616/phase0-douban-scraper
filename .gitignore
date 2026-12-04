@@ -1,0 +1,21 @@
+# Python 编译文件
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 虚拟环境
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# 输出文件（运行时生成，不算源码）
+data/
+*.json
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
